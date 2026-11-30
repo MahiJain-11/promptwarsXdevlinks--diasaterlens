@@ -4,6 +4,9 @@
   "description": "DisasterLens backend API, SQLite/Supabase persistence, and AI root-cause intelligence engine",
   "main": "src/index.js",
   "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
   "scripts": {
     "dev": "node --watch src/index.js",
     "start": "node src/index.js",
