@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: disasterlens-api
+    runtime: node
+    rootDir: server
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DB_PROVIDER
+        value: sqlite
+      - key: CORS_ORIGIN
+        value: "*"

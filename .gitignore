@@ -1,0 +1,22 @@
+# Dependencies & build
+node_modules/
+dist/
+build/
+.vite/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Local SQLite database
+server/data/
+*.db
+*.db-journal
+*.db-wal
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
